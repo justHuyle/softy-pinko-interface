@@ -1,0 +1,35 @@
+:root {
+    --primary-color: #ff589e;
+    --secondary-color: rgb(130, 97, 238);
+    --text-color: #9b9b9b;
+    --white-color: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.margin-t-b-100px {
+    margin: 100px 0;
+}
+
+body {
+    font-family: "Raleway";
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+a:hover {
+    color: var(--primary-color);
+}
+
+.mg-left-50 {
+    margin-left: 50px;
+}
+
+.mg-right-50 {
+    margin-right: 50px;
+}
